@@ -16,4 +16,4 @@ QC / diagnosis tools for multi-modal MRI data, possibly establishing normative v
 
 ### Data package / data grabber 
 "Easily list and download publicly available datasets" (Ben C.) 
-
+- JB @jbpoline
