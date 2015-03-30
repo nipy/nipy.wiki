@@ -17,3 +17,9 @@ QC / diagnosis tools for multi-modal MRI data, possibly establishing normative v
 ### Data package / data grabber 
 "Easily list and download publicly available datasets" (Ben C.) 
 - JB @jbpoline
+
+### nilearn-specific things
+#### nilearn plotting code clean-up
+nilearn plotting code has grown in complexity these past few months it would be nice to try to simplify the code and possibly add more thorough tests.
+
+- Loïc Estève @lesteve
