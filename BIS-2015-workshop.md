@@ -14,6 +14,9 @@ reporting / visualization tools for neuroimaging in python, does not necessarily
 QC / diagnosis tools for multi-modal MRI data, possibly establishing normative values for various quality metrics.
  - Bertrand Thirion @bthirion 
 
+Documentation: work on tools to integrate IPython notebook examples into Sphinx documentation
+ - Ariel Rokem @arokem
+
 ### Data package / data grabber 
 "Easily list and download publicly available datasets" (Ben C.) 
 - JB @jbpoline
