@@ -11,7 +11,7 @@ Which project(s) do people want to work on ?
 Take the pythonic fractions of nipy modeling and analysis tools (design matrix creation, GLM specification and application, statistical mapping), put them in a specific package that would depend on nibabel + nilearn and refactor to improve the API.
  - Bertrand Thirion @bthirion
 
-*Update (May 13th): I am on it !*
+**Update (May 13th): https://github.com/nistats/nistats**
 
 ### niviz
 reporting / visualization tools for neuroimaging in python, does not necessarily have to replace nilearn, etc.
